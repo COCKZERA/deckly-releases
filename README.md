@@ -11,5 +11,5 @@ Windows may show "Windows protected your PC" because the installer isn't code-si
 |---|---|
 | `Deckly-Setup.exe` | The latest Deckly installer |
 | `app/` | Every installer version |
-| `firmware/` | Deck firmware (merged .bin, and the Arduino IDE sketch) |
+| `firmware/` | Deck firmware (compiled .bin files) |
 | `latest.json`, `firmware.json` | Used by the app to check for app and deck updates |
